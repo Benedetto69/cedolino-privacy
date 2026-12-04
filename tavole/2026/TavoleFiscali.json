@@ -1,7 +1,7 @@
 {
   "schemaVersione": 1,
   "versioneLogicaRichiesta": 1,
-  "versione": "2026.39",
+  "versione": "2026.40",
   "annoImposta": 2026,
   "aggiornateAl": "2026-10-12",
   "giorniAnno": 365,
@@ -22,6 +22,14 @@
     }
   ],
   "registroModifiche": [
+    {
+      "data": "2026-12-04",
+      "versione": "2026.40",
+      "voce": "addizionali-comunali",
+      "descrizione": "Aggiornamento automatico: 4 comuni aggiornati dal file ufficiale del Dipartimento Finanze (BERZO DEMO (BS), PERRERO (TO), SAN PIETRO IN CERRO (PC), SANT'APOLLINARE (FR)).",
+      "decorrenza": "Periodo d'imposta 2026",
+      "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/download/tabella.htm"
+    },
     {
       "data": "2026-12-03",
       "versione": "2026.39",
