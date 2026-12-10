@@ -1,7 +1,7 @@
 {
   "schemaVersione": 1,
   "versioneLogicaRichiesta": 1,
-  "versione": "2026.43",
+  "versione": "2026.44",
   "annoImposta": 2026,
   "aggiornateAl": "2026-10-12",
   "giorniAnno": 365,
@@ -19,9 +19,24 @@
       "descrizione": "Addizionale comunale di ROBURENT: nuovi dati ufficiali non interpretabili (Dati del Dipartimento Finanze non interpretabili con certezza: primo scaglione non parte da zero (8001.00)). In uso l'ultima versione verificata.",
       "dal": "2026-11-18",
       "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/download/tabella.htm"
+    },
+    {
+      "id": "comune-D510",
+      "voce": "addizionale-comunale:D510",
+      "descrizione": "Addizionale comunale di FAUGLIA: nuovi dati ufficiali non interpretabili (Dati del Dipartimento Finanze non interpretabili con certezza: scaglione non riconosciuto 'Applicabile a scaglione di reddito da euro 15.000,01 fino a euro 28.000,00,00'). In uso l'ultima versione verificata.",
+      "dal": "2026-12-10",
+      "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/download/tabella.htm"
     }
   ],
   "registroModifiche": [
+    {
+      "data": "2026-12-10",
+      "versione": "2026.44",
+      "voce": "addizionali-comunali",
+      "descrizione": "Aggiornamento automatico: 14 comuni aggiornati dal file ufficiale del Dipartimento Finanze (AIRUNO (LC), BENTIVOGLIO (BO), CUGGIONO (MI), FOMBIO (LO), GERACE (RC), GUARDISTALLO (PI), LARCIANO (PT), LEGNANO (MI), LEVATE (BG), MIRADOLO TERME (PV), MONTECASTRILLI (TR), NONANTOLA (MO), ORNAGO (MB), PREGNANA MILANESE (MI)); 1 comuni con nuovi dati non interpretabili (FAUGLIA): conservata l'ultima versione verificata e segnalati come in verifica.",
+      "decorrenza": "Periodo d'imposta 2026",
+      "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/download/tabella.htm"
+    },
     {
       "data": "2026-12-09",
       "versione": "2026.43",
