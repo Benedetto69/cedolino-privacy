@@ -1,7 +1,7 @@
 {
   "schemaVersione": 1,
   "versioneLogicaRichiesta": 1,
-  "versione": "2026.44",
+  "versione": "2026.45",
   "annoImposta": 2026,
   "aggiornateAl": "2026-10-12",
   "giorniAnno": 365,
@@ -29,6 +29,14 @@
     }
   ],
   "registroModifiche": [
+    {
+      "data": "2026-12-11",
+      "versione": "2026.45",
+      "voce": "addizionali-comunali",
+      "descrizione": "Aggiornamento automatico: 7 comuni aggiornati dal file ufficiale del Dipartimento Finanze (MAIERATO (VV), MANDATORICCIO (CS), ROMBIOLO (VV), SALVE (LE), SAN CALOGERO (VV), SAN NICOLA LA STRADA (CE), VERRETTO (PV)).",
+      "decorrenza": "Periodo d'imposta 2026",
+      "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/download/tabella.htm"
+    },
     {
       "data": "2026-12-10",
       "versione": "2026.44",
